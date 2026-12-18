@@ -1,0 +1,10 @@
+tinytodo.cedarschema.json is a format translation (Cedar schema syntax to Cedar JSON schema,
+via `cedar translate-schema --direction cedar-to-json`) of tinytodo/tinytodo.cedarschema from
+https://github.com/cedar-policy/cedar-examples at commit
+99280344d5500be00940102033053cfdaee29a86.
+
+Copyright Cedar Contributors. Licensed under the Apache License, Version 2.0; see
+LICENSE-cedar-examples in this directory.
+
+infra/avp.tf fetches tinytodo/policies.cedar from the same commit at apply time; it is not
+redistributed here.

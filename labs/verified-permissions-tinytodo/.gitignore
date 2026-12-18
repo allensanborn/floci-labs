@@ -1,1 +1,5 @@
-.work/
+infra/.terraform/
+infra/terraform.tfstate*
+infra/token-entities.json
+# Terraform and OpenTofu each rewrite the lock for their own registry; versions are pinned with ~> in main.tf.
+infra/.terraform.lock.hcl
