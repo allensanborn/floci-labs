@@ -1,0 +1,49 @@
+{
+  "entityList": [
+    { "identifier": { "entityType": "Application", "entityId": "TinyTodo" } },
+
+    { "identifier": { "entityType": "Team", "entityId": "temp" },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" } ] },
+    { "identifier": { "entityType": "Team", "entityId": "admin" },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" } ] },
+    { "identifier": { "entityType": "User", "entityId": "andrew" },
+      "attributes": { "joblevel": { "long": 5 }, "location": { "string": "XYZ77" } },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" },
+                   { "entityType": "Team", "entityId": "admin" },
+                   { "entityType": "Team", "entityId": "temp" } ] },
+    { "identifier": { "entityType": "User", "entityId": "aaron" },
+      "attributes": { "joblevel": { "long": 5 }, "location": { "string": "ABC17" } },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" },
+                   { "entityType": "Team", "entityId": "interns" } ] },
+    { "identifier": { "entityType": "User", "entityId": "kesha" },
+      "attributes": { "joblevel": { "long": 5 }, "location": { "string": "ABC17" } },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" },
+                   { "entityType": "Team", "entityId": "temp" } ] },
+    { "identifier": { "entityType": "User", "entityId": "emina" },
+      "attributes": { "joblevel": { "long": 8 }, "location": { "string": "DEF33" } },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" },
+                   { "entityType": "Team", "entityId": "admin" } ] },
+
+    { "identifier": { "entityType": "Team", "entityId": "list-0-readers" },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" } ] },
+    { "identifier": { "entityType": "Team", "entityId": "list-0-editors" },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" } ] },
+    { "identifier": { "entityType": "Team", "entityId": "interns" },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" },
+                   { "entityType": "Team", "entityId": "temp" },
+                   { "entityType": "Team", "entityId": "list-0-readers" } ] },
+
+    { "identifier": { "entityType": "List", "entityId": "0" },
+      "attributes": {
+        "name":    { "string": "Cedar blog post" },
+        "owner":   { "entityIdentifier": { "entityType": "User", "entityId": "andrew" } },
+        "readers": { "entityIdentifier": { "entityType": "Team", "entityId": "list-0-readers" } },
+        "editors": { "entityIdentifier": { "entityType": "Team", "entityId": "list-0-editors" } },
+        "tasks":   { "set": [
+          { "record": { "id": { "long": 1 }, "name": { "string": "Draft the post" },    "state": { "string": "checked" } } },
+          { "record": { "id": { "long": 2 }, "name": { "string": "Revise and polish" }, "state": { "string": "unchecked" } } }
+        ] }
+      },
+      "parents": [ { "entityType": "Application", "entityId": "TinyTodo" } ] }
+  ]
+}
